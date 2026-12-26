@@ -1,0 +1,697 @@
+{
+  "horizon_years": 4.5,
+  "main": {
+    "people": 1935,
+    "deaths": 189,
+    "deaths_by_horizon": 126,
+    "models": {
+      "cox_age_sex": {
+        "c": 0.6678,
+        "auc": 0.6622,
+        "brier": 0.0593,
+        "c_ci": [
+          0.627,
+          0.7066
+        ],
+        "auc_ci": [
+          0.6117,
+          0.7115
+        ],
+        "brier_ci": [
+          0.0502,
+          0.0683
+        ],
+        "observed_over_expected": 1.024,
+        "calibration_slope": 0.856,
+        "net_benefit_10pct": 0.0079
+      },
+      "cox_age_sex_movement": {
+        "c": 0.7441,
+        "auc": 0.7564,
+        "brier": 0.0558,
+        "c_ci": [
+          0.7057,
+          0.7801
+        ],
+        "auc_ci": [
+          0.7069,
+          0.801
+        ],
+        "brier_ci": [
+          0.0472,
+          0.0646
+        ],
+        "observed_over_expected": 1.021,
+        "calibration_slope": 1.093,
+        "net_benefit_10pct": 0.0178
+      },
+      "cox_clinical": {
+        "c": 0.7545,
+        "auc": 0.7593,
+        "brier": 0.0573,
+        "c_ci": [
+          0.7219,
+          0.7854
+        ],
+        "auc_ci": [
+          0.7187,
+          0.798
+        ],
+        "brier_ci": [
+          0.0486,
+          0.0662
+        ],
+        "observed_over_expected": 1.049,
+        "calibration_slope": 1.045,
+        "net_benefit_10pct": 0.016
+      },
+      "cox_clinical_movement": {
+        "c": 0.7821,
+        "auc": 0.7948,
+        "brier": 0.0554,
+        "c_ci": [
+          0.7482,
+          0.8134
+        ],
+        "auc_ci": [
+          0.7516,
+          0.8322
+        ],
+        "brier_ci": [
+          0.0471,
+          0.0642
+        ],
+        "observed_over_expected": 1.026,
+        "calibration_slope": 1.214,
+        "net_benefit_10pct": 0.0176
+      },
+      "gbm_clinical": {
+        "c": 0.7506,
+        "auc": 0.7567,
+        "brier": 0.0564,
+        "c_ci": [
+          0.7145,
+          0.7854
+        ],
+        "auc_ci": [
+          0.712,
+          0.7992
+        ],
+        "brier_ci": [
+          0.048,
+          0.0651
+        ],
+        "observed_over_expected": 0.969,
+        "calibration_slope": 1.171,
+        "net_benefit_10pct": 0.0171
+      },
+      "gbm_clinical_movement": {
+        "c": 0.77,
+        "auc": 0.7778,
+        "brier": 0.0542,
+        "c_ci": [
+          0.7342,
+          0.8041
+        ],
+        "auc_ci": [
+          0.7341,
+          0.8194
+        ],
+        "brier_ci": [
+          0.0462,
+          0.0627
+        ],
+        "observed_over_expected": 0.925,
+        "calibration_slope": 1.115,
+        "net_benefit_10pct": 0.0176
+      }
+    },
+    "gains": {
+      "cox_age_sex_movement - cox_age_sex": {
+        "c": {
+          "diff": 0.0763,
+          "ci": [
+            0.0432,
+            0.1096
+          ]
+        },
+        "auc": {
+          "diff": 0.0942,
+          "ci": [
+            0.0538,
+            0.1353
+          ]
+        },
+        "brier": {
+          "diff": -0.0035,
+          "ci": [
+            -0.0055,
+            -0.0016
+          ]
+        }
+      },
+      "cox_age_sex_movement - cox_clinical": {
+        "c": {
+          "diff": -0.0104,
+          "ci": [
+            -0.0446,
+            0.0215
+          ]
+        },
+        "auc": {
+          "diff": -0.0029,
+          "ci": [
+            -0.045,
+            0.0371
+          ]
+        },
+        "brier": {
+          "diff": -0.0014,
+          "ci": [
+            -0.0038,
+            0.0009
+          ]
+        }
+      },
+      "cox_clinical_movement - cox_clinical": {
+        "c": {
+          "diff": 0.0275,
+          "ci": [
+            0.0065,
+            0.0477
+          ]
+        },
+        "auc": {
+          "diff": 0.0355,
+          "ci": [
+            0.0109,
+            0.06
+          ]
+        },
+        "brier": {
+          "diff": -0.0019,
+          "ci": [
+            -0.0035,
+            -0.0003
+          ]
+        }
+      },
+      "gbm_clinical_movement - gbm_clinical": {
+        "c": {
+          "diff": 0.0195,
+          "ci": [
+            -0.0048,
+            0.0434
+          ]
+        },
+        "auc": {
+          "diff": 0.0211,
+          "ci": [
+            -0.0079,
+            0.0502
+          ]
+        },
+        "brier": {
+          "diff": -0.0022,
+          "ci": [
+            -0.0041,
+            -0.0004
+          ]
+        }
+      },
+      "gbm_clinical_movement - cox_clinical_movement": {
+        "c": {
+          "diff": -0.012,
+          "ci": [
+            -0.0268,
+            0.0027
+          ]
+        },
+        "auc": {
+          "diff": -0.017,
+          "ci": [
+            -0.036,
+            0.0031
+          ]
+        },
+        "brier": {
+          "diff": -0.0011,
+          "ci": [
+            -0.0025,
+            0.0002
+          ]
+        }
+      }
+    }
+  },
+  "swapped": {
+    "people": 1895,
+    "deaths": 274,
+    "deaths_by_horizon": 121,
+    "models": {
+      "cox_age_sex": {
+        "c": 0.6811,
+        "auc": 0.6709,
+        "brier": 0.0581,
+        "c_ci": [
+          0.6501,
+          0.7129
+        ],
+        "auc_ci": [
+          0.6151,
+          0.7208
+        ],
+        "brier_ci": [
+          0.0492,
+          0.0677
+        ],
+        "observed_over_expected": 0.987,
+        "calibration_slope": 0.961,
+        "net_benefit_10pct": 0.0104
+      },
+      "cox_age_sex_movement": {
+        "c": 0.7579,
+        "auc": 0.7725,
+        "brier": 0.0554,
+        "c_ci": [
+          0.7283,
+          0.7823
+        ],
+        "auc_ci": [
+          0.7294,
+          0.8135
+        ],
+        "brier_ci": [
+          0.0476,
+          0.0644
+        ],
+        "observed_over_expected": 1.006,
+        "calibration_slope": 0.983,
+        "net_benefit_10pct": 0.0178
+      },
+      "cox_clinical": {
+        "c": 0.744,
+        "auc": 0.7614,
+        "brier": 0.055,
+        "c_ci": [
+          0.7137,
+          0.7727
+        ],
+        "auc_ci": [
+          0.7137,
+          0.8059
+        ],
+        "brier_ci": [
+          0.0471,
+          0.0639
+        ],
+        "observed_over_expected": 0.981,
+        "calibration_slope": 0.921,
+        "net_benefit_10pct": 0.0183
+      },
+      "cox_clinical_movement": {
+        "c": 0.7736,
+        "auc": 0.7934,
+        "brier": 0.0538,
+        "c_ci": [
+          0.7421,
+          0.7993
+        ],
+        "auc_ci": [
+          0.7505,
+          0.8321
+        ],
+        "brier_ci": [
+          0.0458,
+          0.0628
+        ],
+        "observed_over_expected": 1.003,
+        "calibration_slope": 0.963,
+        "net_benefit_10pct": 0.0188
+      }
+    },
+    "gains": {
+      "cox_age_sex_movement - cox_age_sex": {
+        "c": {
+          "diff": 0.0768,
+          "ci": [
+            0.051,
+            0.1009
+          ]
+        },
+        "auc": {
+          "diff": 0.1015,
+          "ci": [
+            0.0585,
+            0.1395
+          ]
+        },
+        "brier": {
+          "diff": -0.0026,
+          "ci": [
+            -0.0053,
+            -0.0001
+          ]
+        }
+      },
+      "cox_age_sex_movement - cox_clinical": {
+        "c": {
+          "diff": 0.0139,
+          "ci": [
+            -0.01,
+            0.0413
+          ]
+        },
+        "auc": {
+          "diff": 0.0111,
+          "ci": [
+            -0.028,
+            0.0517
+          ]
+        },
+        "brier": {
+          "diff": 0.0004,
+          "ci": [
+            -0.0026,
+            0.0031
+          ]
+        }
+      },
+      "cox_clinical_movement - cox_clinical": {
+        "c": {
+          "diff": 0.0296,
+          "ci": [
+            0.0147,
+            0.0453
+          ]
+        },
+        "auc": {
+          "diff": 0.032,
+          "ci": [
+            0.0069,
+            0.0592
+          ]
+        },
+        "brier": {
+          "diff": -0.0012,
+          "ci": [
+            -0.0035,
+            0.0008
+          ]
+        }
+      }
+    }
+  },
+  "healthy_only": {
+    "people": 1553,
+    "deaths": 95,
+    "deaths_by_horizon": 53,
+    "models": {
+      "cox_age_sex": {
+        "c": 0.6788,
+        "auc": 0.6535,
+        "brier": 0.0324,
+        "c_ci": [
+          0.6201,
+          0.7325
+        ],
+        "auc_ci": [
+          0.5768,
+          0.7295
+        ],
+        "brier_ci": [
+          0.0248,
+          0.0412
+        ],
+        "observed_over_expected": 1.015,
+        "calibration_slope": 0.799,
+        "net_benefit_10pct": 0.0015
+      },
+      "cox_age_sex_movement": {
+        "c": 0.7594,
+        "auc": 0.7621,
+        "brier": 0.0307,
+        "c_ci": [
+          0.707,
+          0.8066
+        ],
+        "auc_ci": [
+          0.6884,
+          0.8285
+        ],
+        "brier_ci": [
+          0.0233,
+          0.039
+        ],
+        "observed_over_expected": 0.983,
+        "calibration_slope": 1.091,
+        "net_benefit_10pct": 0.0039
+      },
+      "cox_clinical": {
+        "c": 0.7542,
+        "auc": 0.7413,
+        "brier": 0.0319,
+        "c_ci": [
+          0.7047,
+          0.7942
+        ],
+        "auc_ci": [
+          0.6747,
+          0.8045
+        ],
+        "brier_ci": [
+          0.0244,
+          0.0404
+        ],
+        "observed_over_expected": 1.025,
+        "calibration_slope": 1.063,
+        "net_benefit_10pct": 0.0015
+      },
+      "cox_clinical_movement": {
+        "c": 0.7861,
+        "auc": 0.7879,
+        "brier": 0.0306,
+        "c_ci": [
+          0.7366,
+          0.8284
+        ],
+        "auc_ci": [
+          0.714,
+          0.8485
+        ],
+        "brier_ci": [
+          0.0231,
+          0.039
+        ],
+        "observed_over_expected": 0.993,
+        "calibration_slope": 1.253,
+        "net_benefit_10pct": 0.0062
+      }
+    },
+    "gains": {
+      "cox_age_sex_movement - cox_age_sex": {
+        "c": {
+          "diff": 0.0806,
+          "ci": [
+            0.0286,
+            0.132
+          ]
+        },
+        "auc": {
+          "diff": 0.1086,
+          "ci": [
+            0.039,
+            0.1727
+          ]
+        },
+        "brier": {
+          "diff": -0.0018,
+          "ci": [
+            -0.0035,
+            -0.0003
+          ]
+        }
+      },
+      "cox_age_sex_movement - cox_clinical": {
+        "c": {
+          "diff": 0.0052,
+          "ci": [
+            -0.0403,
+            0.051
+          ]
+        },
+        "auc": {
+          "diff": 0.0209,
+          "ci": [
+            -0.0391,
+            0.0808
+          ]
+        },
+        "brier": {
+          "diff": -0.0012,
+          "ci": [
+            -0.0031,
+            0.0003
+          ]
+        }
+      },
+      "cox_clinical_movement - cox_clinical": {
+        "c": {
+          "diff": 0.0319,
+          "ci": [
+            -0.0004,
+            0.0659
+          ]
+        },
+        "auc": {
+          "diff": 0.0467,
+          "ci": [
+            0.0038,
+            0.0887
+          ]
+        },
+        "brier": {
+          "diff": -0.0013,
+          "ci": [
+            -0.0027,
+            -0.0001
+          ]
+        }
+      }
+    }
+  },
+  "movement_age": {
+    "gap_sd_years": 12.6,
+    "corr_with_age": -0.043,
+    "adjusted": {
+      "hr_per_5_years": 1.26,
+      "ci": [
+        1.18,
+        1.35
+      ],
+      "p": 8.3e-11
+    },
+    "adjusted_healthy_only": {
+      "hr_per_5_years": 1.29,
+      "ci": [
+        1.16,
+        1.43
+      ],
+      "p": 1.1e-06
+    }
+  },
+  "subgroups": {
+    "Women": {
+      "people": 1019,
+      "deaths": 61,
+      "expected": 56.8,
+      "auc": 0.771,
+      "calibration_z": 0.59
+    },
+    "Men": {
+      "people": 916,
+      "deaths": 65,
+      "expected": 66.0,
+      "auc": 0.822,
+      "calibration_z": -0.13
+    },
+    "50-59": {
+      "people": 733,
+      "deaths": 27,
+      "expected": 27.7,
+      "auc": 0.845,
+      "calibration_z": -0.14
+    },
+    "60-69": {
+      "people": 749,
+      "deaths": 42,
+      "expected": 46.6,
+      "auc": 0.706,
+      "calibration_z": -0.72
+    },
+    "70-79": {
+      "people": 453,
+      "deaths": 57,
+      "expected": 48.5,
+      "auc": 0.757,
+      "calibration_z": 1.35
+    },
+    "Mexican American": {
+      "people": 256,
+      "deaths": 11,
+      "expected": 14.4,
+      "auc": null,
+      "calibration_z": -0.95
+    },
+    "Other Hispanic": {
+      "people": 170,
+      "deaths": 3,
+      "expected": 8.4,
+      "auc": null,
+      "calibration_z": -1.94
+    },
+    "White": {
+      "people": 854,
+      "deaths": 72,
+      "expected": 57.4,
+      "auc": 0.793,
+      "calibration_z": 2.08
+    },
+    "Black": {
+      "people": 443,
+      "deaths": 33,
+      "expected": 31.2,
+      "auc": 0.755,
+      "calibration_z": 0.36
+    },
+    "Asian": {
+      "people": 182,
+      "deaths": 6,
+      "expected": 9.5,
+      "auc": null,
+      "calibration_z": -1.23
+    }
+  },
+  "cox_penalties": {
+    "cox_age_sex": 0.003,
+    "cox_age_sex_movement": 0.03,
+    "cox_clinical": 0.03,
+    "cox_clinical_movement": 0.1
+  },
+  "hazard_ratios_per_sd": {
+    "log_peak_hour": 0.84,
+    "relative_amplitude": 0.9,
+    "log_total": 0.9,
+    "bmi": 0.91,
+    "log_m10": 0.93,
+    "shape_4": 0.94,
+    "day_to_day_cv": 0.95,
+    "shape_2": 0.95,
+    "female": 0.95,
+    "fragmentation": 0.96,
+    "evening_share": 0.98,
+    "m10_midpoint": 0.99,
+    "former_smoker": 1.01,
+    "cholesterol": 1.01,
+    "sleep_hours": 1.01,
+    "hdl": 1.01,
+    "stroke": 1.02,
+    "bmi_low": 1.02,
+    "sbp": 1.02,
+    "bp_medication": 1.03,
+    "shape_1": 1.04,
+    "walking_difficulty": 1.06,
+    "hba1c": 1.07,
+    "coronary_disease": 1.07,
+    "stability": 1.08,
+    "cancer": 1.08,
+    "current_smoker": 1.09,
+    "emphysema": 1.1,
+    "log_l5": 1.1,
+    "heart_failure": 1.11,
+    "shape_3": 1.12,
+    "diabetes": 1.12,
+    "poor_health": 1.18,
+    "age": 1.3
+  }
+}
